@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Leap Year Checker</title>
+</head>
+
+<body>
+
+    <h1>Leap Year Checker</h1>
+
+    <form action="/check" method="POST">
+        Enter Year:
+        <input type="number" name="year" required>
+        <button type="submit">Check</button>
+    </form>
+
+    {% if result %}
+    <h2>{{ result }}</h2>
+    {% endif %}
+
+</body>
+
+</html>
